@@ -1,0 +1,38 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Private keys
+backend/keys/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated files
+backend/certificates_pdf/
+backend/qrcodes/
+
+# Node
+node_modules/
+frontend/node_modules/
+
+# Build files
+frontend/dist/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
